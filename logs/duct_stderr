@@ -1,0 +1,42 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:17:48,367 [    INFO] Validating 13 files
+2026-12-13 02:17:57,794 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:17:58,485 [    INFO] [1/13] sub-monk-g/sub-monk-g_ses-session6.nwb: OK
+2026-12-13 02:17:58,520 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:17:58,585 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:17:58,868 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:17:59,096 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:17:59,243 [    INFO] [2/13] sub-monk-g/sub-monk-g_ses-session5.nwb: OK
+2026-12-13 02:17:59,257 [    INFO] [3/13] sub-monk-g/sub-monk-g_ses-session7.nwb: OK
+2026-12-13 02:17:59,348 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:17:59,375 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:17:59,397 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:17:59,600 [    INFO] [4/13] sub-monk-g/sub-monk-g_ses-session2.nwb: OK
+2026-12-13 02:17:59,758 [    INFO] [5/13] sub-monk-g/sub-monk-g_ses-session8.nwb: OK
+2026-12-13 02:18:00,158 [    INFO] [6/13] sub-monk-g/sub-monk-g_ses-session0.nwb: OK
+2026-12-13 02:18:00,158 [    INFO] [7/13] sub-monk-g/sub-monk-g_ses-session4.nwb: OK
+2026-12-13 02:18:00,239 [    INFO] [8/13] sub-monk-g/sub-monk-g_ses-session3.nwb: OK
+2026-12-13 02:18:00,688 [    INFO] [9/13] sub-monk-g/sub-monk-g_ses-session1.nwb: OK
+2026-12-13 02:18:01,504 [    INFO] [10/13] sub-monk-j/sub-monk-j_ses-session3.nwb: OK
+2026-12-13 02:18:01,693 [    INFO] [11/13] sub-monk-j/sub-monk-j_ses-session1.nwb: OK
+2026-12-13 02:18:01,914 [    INFO] [12/13] sub-monk-j/sub-monk-j_ses-session2.nwb: OK
+2026-12-13 02:18:02,112 [    INFO] [13/13] sub-monk-j/sub-monk-j_ses-session0.nwb: OK
+2026-12-13 02:18:03,454 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 13
+By severity:
+  INFO: 13
+By validator:
+  dandi: 13
+By standard:
+  DANDI-LAYOUT: 13
+2026-12-13 02:18:03,454 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.17.46Z-3909.log
+2026-12-13 02:18:04,321 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.18.04Z-8580.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
